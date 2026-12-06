@@ -23,31 +23,31 @@
       "id": "ghui",
       "version": "0.9.1",
       "license": "MIT",
-      "stars": 1160
+      "stars": 1161
     },
     {
       "id": "gloomberb",
-      "version": "0.20.26",
+      "version": "0.20.28",
       "license": "MIT",
-      "stars": 2892
+      "stars": 2901
     },
     {
       "id": "hunk",
       "version": "0.25.0",
       "license": "MIT",
-      "stars": 9956
+      "stars": 9959
     },
     {
       "id": "noodle",
       "version": "v1.0.2",
       "license": "Apache-2.0",
-      "stars": 437
+      "stars": 438
     },
     {
       "id": "opencode",
       "version": "1.19.6",
       "license": "MIT",
-      "stars": 231073
+      "stars": 231257
     },
     {
       "id": "opendocker",
@@ -56,7 +56,7 @@
     },
     {
       "id": "opentui-core",
-      "stars": 14003
+      "stars": 14012
     },
     {
       "id": "opentui-doom",
@@ -66,11 +66,11 @@
     },
     {
       "id": "opentui-examples",
-      "stars": 14003
+      "stars": 14012
     },
     {
       "id": "opentui-keymap",
-      "stars": 14003
+      "stars": 14012
     },
     {
       "id": "opentui-lint",
@@ -80,11 +80,11 @@
     },
     {
       "id": "opentui-qrcode",
-      "stars": 14003
+      "stars": 14012
     },
     {
       "id": "opentui-react",
-      "stars": 14003
+      "stars": 14012
     },
     {
       "id": "opentui-responsive",
@@ -94,7 +94,7 @@
     },
     {
       "id": "opentui-solid",
-      "stars": 14003
+      "stars": 14012
     },
     {
       "id": "opentui-spinner",
@@ -110,7 +110,7 @@
     },
     {
       "id": "opentui-ssh",
-      "stars": 14003
+      "stars": 14012
     },
     {
       "id": "opentui-tex",
@@ -120,7 +120,7 @@
     },
     {
       "id": "opentui-three",
-      "stars": 14003
+      "stars": 14012
     },
     {
       "id": "otel-tui",
@@ -180,7 +180,7 @@
       "id": "waha-tui",
       "version": "1.7.5",
       "license": "MIT",
-      "stars": 416
+      "stars": 415
     }
   ]
 }
