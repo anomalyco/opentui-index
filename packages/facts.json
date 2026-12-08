@@ -3,7 +3,7 @@
   "packages": [
     {
       "id": "awsesh",
-      "version": "v1.4.5",
+      "version": "v1.6.2",
       "license": "MIT",
       "stars": 143
     },
@@ -29,31 +29,31 @@
       "id": "ghui",
       "version": "0.9.1",
       "license": "MIT",
-      "stars": 1161
+      "stars": 1163
     },
     {
       "id": "gloomberb",
       "version": "0.20.28",
       "license": "MIT",
-      "stars": 2905
+      "stars": 2906
     },
     {
       "id": "hunk",
       "version": "0.25.0",
       "license": "MIT",
-      "stars": 9961
+      "stars": 9969
     },
     {
       "id": "noodle",
-      "version": "v1.0.2",
+      "version": "v1.0.3",
       "license": "Apache-2.0",
-      "stars": 438
+      "stars": 439
     },
     {
       "id": "opencode",
       "version": "1.19.6",
       "license": "MIT",
-      "stars": 231430
+      "stars": 231650
     },
     {
       "id": "opendocker",
@@ -62,7 +62,7 @@
     },
     {
       "id": "opentui-core",
-      "stars": 14019
+      "stars": 14030
     },
     {
       "id": "opentui-doom",
@@ -72,11 +72,11 @@
     },
     {
       "id": "opentui-examples",
-      "stars": 14019
+      "stars": 14030
     },
     {
       "id": "opentui-keymap",
-      "stars": 14019
+      "stars": 14030
     },
     {
       "id": "opentui-lint",
@@ -86,11 +86,11 @@
     },
     {
       "id": "opentui-qrcode",
-      "stars": 14019
+      "stars": 14030
     },
     {
       "id": "opentui-react",
-      "stars": 14019
+      "stars": 14030
     },
     {
       "id": "opentui-responsive",
@@ -100,7 +100,7 @@
     },
     {
       "id": "opentui-solid",
-      "stars": 14019
+      "stars": 14030
     },
     {
       "id": "opentui-spinner",
@@ -116,7 +116,7 @@
     },
     {
       "id": "opentui-ssh",
-      "stars": 14019
+      "stars": 14030
     },
     {
       "id": "opentui-tex",
@@ -126,7 +126,7 @@
     },
     {
       "id": "opentui-three",
-      "stars": 14019
+      "stars": 14030
     },
     {
       "id": "otel-tui",
@@ -174,7 +174,7 @@
       "id": "tfm-tui",
       "version": "v1.2.0",
       "license": "MIT",
-      "stars": 371
+      "stars": 372
     },
     {
       "id": "tuiparts",
