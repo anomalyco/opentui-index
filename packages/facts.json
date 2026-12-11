@@ -29,19 +29,19 @@
       "id": "ghui",
       "version": "0.9.1",
       "license": "MIT",
-      "stars": 1164
+      "stars": 1165
     },
     {
       "id": "gloomberb",
       "version": "0.20.29",
       "license": "MIT",
-      "stars": 2911
+      "stars": 2912
     },
     {
       "id": "hunk",
       "version": "0.25.0",
       "license": "MIT",
-      "stars": 9983
+      "stars": 9987
     },
     {
       "id": "noodle",
@@ -53,7 +53,7 @@
       "id": "opencode",
       "version": "1.19.6",
       "license": "MIT",
-      "stars": 232085
+      "stars": 232335
     },
     {
       "id": "opendocker",
@@ -62,7 +62,7 @@
     },
     {
       "id": "opentui-core",
-      "stars": 14044
+      "stars": 14062
     },
     {
       "id": "opentui-doom",
@@ -72,11 +72,11 @@
     },
     {
       "id": "opentui-examples",
-      "stars": 14044
+      "stars": 14062
     },
     {
       "id": "opentui-keymap",
-      "stars": 14044
+      "stars": 14062
     },
     {
       "id": "opentui-lint",
@@ -86,11 +86,11 @@
     },
     {
       "id": "opentui-qrcode",
-      "stars": 14044
+      "stars": 14062
     },
     {
       "id": "opentui-react",
-      "stars": 14044
+      "stars": 14062
     },
     {
       "id": "opentui-responsive",
@@ -100,7 +100,7 @@
     },
     {
       "id": "opentui-solid",
-      "stars": 14044
+      "stars": 14062
     },
     {
       "id": "opentui-spinner",
@@ -116,7 +116,7 @@
     },
     {
       "id": "opentui-ssh",
-      "stars": 14044
+      "stars": 14062
     },
     {
       "id": "opentui-tex",
@@ -126,7 +126,7 @@
     },
     {
       "id": "opentui-three",
-      "stars": 14044
+      "stars": 14062
     },
     {
       "id": "otel-tui",
@@ -162,7 +162,7 @@
       "id": "termcn",
       "version": "0.0.0",
       "license": "MIT",
-      "stars": 1247
+      "stars": 1248
     },
     {
       "id": "termdraw",
@@ -174,19 +174,19 @@
       "id": "tfm-tui",
       "version": "v1.2.0",
       "license": "MIT",
-      "stars": 373
+      "stars": 374
     },
     {
       "id": "tuiparts",
       "version": "0.0.6",
       "license": "MIT",
-      "stars": 277
+      "stars": 276
     },
     {
       "id": "waha-tui",
       "version": "1.7.5",
       "license": "MIT",
-      "stars": 414
+      "stars": 415
     }
   ]
 }
