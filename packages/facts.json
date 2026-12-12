@@ -17,7 +17,7 @@
       "id": "critique",
       "version": "0.5.0",
       "license": "MIT",
-      "stars": 1292
+      "stars": 1293
     },
     {
       "id": "easiarr",
@@ -29,19 +29,19 @@
       "id": "ghui",
       "version": "0.9.1",
       "license": "MIT",
-      "stars": 1165
+      "stars": 1169
     },
     {
       "id": "gloomberb",
-      "version": "0.20.29",
+      "version": "0.20.30",
       "license": "MIT",
-      "stars": 2912
+      "stars": 2914
     },
     {
       "id": "hunk",
       "version": "0.25.0",
       "license": "MIT",
-      "stars": 9987
+      "stars": 9992
     },
     {
       "id": "noodle",
@@ -53,16 +53,16 @@
       "id": "opencode",
       "version": "1.19.6",
       "license": "MIT",
-      "stars": 232335
+      "stars": 232529
     },
     {
       "id": "opendocker",
       "version": "0.7.4",
-      "stars": 46
+      "stars": 45
     },
     {
       "id": "opentui-core",
-      "stars": 14062
+      "stars": 14069
     },
     {
       "id": "opentui-doom",
@@ -72,11 +72,11 @@
     },
     {
       "id": "opentui-examples",
-      "stars": 14062
+      "stars": 14069
     },
     {
       "id": "opentui-keymap",
-      "stars": 14062
+      "stars": 14069
     },
     {
       "id": "opentui-lint",
@@ -86,11 +86,11 @@
     },
     {
       "id": "opentui-qrcode",
-      "stars": 14062
+      "stars": 14069
     },
     {
       "id": "opentui-react",
-      "stars": 14062
+      "stars": 14069
     },
     {
       "id": "opentui-responsive",
@@ -100,7 +100,7 @@
     },
     {
       "id": "opentui-solid",
-      "stars": 14062
+      "stars": 14069
     },
     {
       "id": "opentui-spinner",
@@ -116,7 +116,7 @@
     },
     {
       "id": "opentui-ssh",
-      "stars": 14062
+      "stars": 14069
     },
     {
       "id": "opentui-tex",
@@ -126,7 +126,7 @@
     },
     {
       "id": "opentui-three",
-      "stars": 14062
+      "stars": 14069
     },
     {
       "id": "otel-tui",
@@ -162,7 +162,7 @@
       "id": "termcn",
       "version": "0.0.0",
       "license": "MIT",
-      "stars": 1248
+      "stars": 1247
     },
     {
       "id": "termdraw",
