@@ -29,19 +29,19 @@
       "id": "ghui",
       "version": "0.9.1",
       "license": "MIT",
-      "stars": 1169
+      "stars": 1171
     },
     {
       "id": "gloomberb",
-      "version": "0.20.30",
+      "version": "0.20.36",
       "license": "MIT",
-      "stars": 2914
+      "stars": 2916
     },
     {
       "id": "hunk",
       "version": "0.25.0",
       "license": "MIT",
-      "stars": 9992
+      "stars": 9998
     },
     {
       "id": "noodle",
@@ -53,7 +53,7 @@
       "id": "opencode",
       "version": "1.19.6",
       "license": "MIT",
-      "stars": 232529
+      "stars": 232674
     },
     {
       "id": "opendocker",
@@ -62,7 +62,7 @@
     },
     {
       "id": "opentui-core",
-      "stars": 14069
+      "stars": 14081
     },
     {
       "id": "opentui-doom",
@@ -72,11 +72,11 @@
     },
     {
       "id": "opentui-examples",
-      "stars": 14069
+      "stars": 14081
     },
     {
       "id": "opentui-keymap",
-      "stars": 14069
+      "stars": 14081
     },
     {
       "id": "opentui-lint",
@@ -86,11 +86,11 @@
     },
     {
       "id": "opentui-qrcode",
-      "stars": 14069
+      "stars": 14081
     },
     {
       "id": "opentui-react",
-      "stars": 14069
+      "stars": 14081
     },
     {
       "id": "opentui-responsive",
@@ -100,7 +100,7 @@
     },
     {
       "id": "opentui-solid",
-      "stars": 14069
+      "stars": 14081
     },
     {
       "id": "opentui-spinner",
@@ -116,7 +116,7 @@
     },
     {
       "id": "opentui-ssh",
-      "stars": 14069
+      "stars": 14081
     },
     {
       "id": "opentui-tex",
@@ -126,7 +126,7 @@
     },
     {
       "id": "opentui-three",
-      "stars": 14069
+      "stars": 14081
     },
     {
       "id": "otel-tui",
@@ -168,7 +168,7 @@
       "id": "termdraw",
       "version": "0.4.1",
       "license": "MIT",
-      "stars": 356
+      "stars": 357
     },
     {
       "id": "tfm-tui",
@@ -180,7 +180,7 @@
       "id": "tuiparts",
       "version": "0.0.6",
       "license": "MIT",
-      "stars": 276
+      "stars": 277
     },
     {
       "id": "waha-tui",
