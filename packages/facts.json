@@ -17,7 +17,7 @@
       "id": "critique",
       "version": "0.5.0",
       "license": "MIT",
-      "stars": 1294
+      "stars": 1295
     },
     {
       "id": "easiarr",
@@ -29,19 +29,19 @@
       "id": "ghui",
       "version": "0.9.1",
       "license": "MIT",
-      "stars": 1172
+      "stars": 1174
     },
     {
       "id": "gloomberb",
-      "version": "0.21.2",
+      "version": "0.21.3",
       "license": "MIT",
-      "stars": 2936
+      "stars": 2937
     },
     {
       "id": "hunk",
       "version": "0.26.0",
       "license": "MIT",
-      "stars": 10056
+      "stars": 10058
     },
     {
       "id": "noodle",
@@ -53,7 +53,7 @@
       "id": "opencode",
       "version": "1.19.6",
       "license": "MIT",
-      "stars": 233937
+      "stars": 234263
     },
     {
       "id": "opendocker",
@@ -62,7 +62,7 @@
     },
     {
       "id": "opentui-core",
-      "stars": 14140
+      "stars": 14160
     },
     {
       "id": "opentui-doom",
@@ -72,11 +72,11 @@
     },
     {
       "id": "opentui-examples",
-      "stars": 14140
+      "stars": 14160
     },
     {
       "id": "opentui-keymap",
-      "stars": 14140
+      "stars": 14160
     },
     {
       "id": "opentui-lint",
@@ -86,11 +86,11 @@
     },
     {
       "id": "opentui-qrcode",
-      "stars": 14140
+      "stars": 14160
     },
     {
       "id": "opentui-react",
-      "stars": 14140
+      "stars": 14160
     },
     {
       "id": "opentui-responsive",
@@ -100,7 +100,7 @@
     },
     {
       "id": "opentui-solid",
-      "stars": 14140
+      "stars": 14160
     },
     {
       "id": "opentui-spinner",
@@ -116,7 +116,7 @@
     },
     {
       "id": "opentui-ssh",
-      "stars": 14140
+      "stars": 14160
     },
     {
       "id": "opentui-tex",
@@ -126,7 +126,7 @@
     },
     {
       "id": "opentui-three",
-      "stars": 14140
+      "stars": 14160
     },
     {
       "id": "otel-tui",
@@ -186,7 +186,7 @@
       "id": "waha-tui",
       "version": "1.7.5",
       "license": "MIT",
-      "stars": 417
+      "stars": 418
     }
   ]
 }
