@@ -17,7 +17,7 @@
       "id": "critique",
       "version": "0.5.0",
       "license": "MIT",
-      "stars": 1295
+      "stars": 1296
     },
     {
       "id": "easiarr",
@@ -35,7 +35,7 @@
       "id": "gloomberb",
       "version": "0.21.4",
       "license": "MIT",
-      "stars": 2946
+      "stars": 2950
     },
     {
       "id": "hunk",
@@ -47,13 +47,13 @@
       "id": "noodle",
       "version": "v1.1.1",
       "license": "Apache-2.0",
-      "stars": 442
+      "stars": 444
     },
     {
       "id": "opencode",
       "version": "1.19.6",
       "license": "MIT",
-      "stars": 234833
+      "stars": 235099
     },
     {
       "id": "opendocker",
@@ -62,7 +62,7 @@
     },
     {
       "id": "opentui-core",
-      "stars": 14183
+      "stars": 14194
     },
     {
       "id": "opentui-doom",
@@ -72,11 +72,11 @@
     },
     {
       "id": "opentui-examples",
-      "stars": 14183
+      "stars": 14194
     },
     {
       "id": "opentui-keymap",
-      "stars": 14183
+      "stars": 14194
     },
     {
       "id": "opentui-lint",
@@ -86,11 +86,11 @@
     },
     {
       "id": "opentui-qrcode",
-      "stars": 14183
+      "stars": 14194
     },
     {
       "id": "opentui-react",
-      "stars": 14183
+      "stars": 14194
     },
     {
       "id": "opentui-responsive",
@@ -100,7 +100,7 @@
     },
     {
       "id": "opentui-solid",
-      "stars": 14183
+      "stars": 14194
     },
     {
       "id": "opentui-spinner",
@@ -116,7 +116,7 @@
     },
     {
       "id": "opentui-ssh",
-      "stars": 14183
+      "stars": 14194
     },
     {
       "id": "opentui-tex",
@@ -126,11 +126,11 @@
     },
     {
       "id": "opentui-three",
-      "stars": 14183
+      "stars": 14194
     },
     {
       "id": "otel-tui",
-      "version": "v0.9.0",
+      "version": "v0.10.0",
       "license": "MIT",
       "stars": 1
     },
@@ -174,7 +174,7 @@
       "id": "tfm-tui",
       "version": "v1.2.0",
       "license": "MIT",
-      "stars": 375
+      "stars": 376
     },
     {
       "id": "tuiparts",
